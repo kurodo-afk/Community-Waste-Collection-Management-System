@@ -1,6 +1,3 @@
-# Community-Waste-Collection-Management-System
-C# Console Application for Cebu City Waste Collection Management
-
 # Community Waste Collection Management System
 
 A C# Console Application developed to manage barangay information, household accounts, waste collection records, collection schedules, and reports for Cebu City.
